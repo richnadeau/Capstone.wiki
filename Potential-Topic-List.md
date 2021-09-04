@@ -4,8 +4,12 @@ This service capstone will have me start finding and researching new vulnerabili
 
 This topic interests me as I really enjoyed looking into older vulnerabilities and exploits during my SEC 335 class I took last year. I want to bring this to the next level by looking into and researching more recent CVEs that I can install and configure on target servers and can be used in future classes for exploitation. I feel that this capstone project will help me personally stay up to date with the latest CVEs that are endlessly being found and stay on top of them as I enter the workforce after this year.
 
+The plan would be to get in contact with Devin about the project (I have), learn some more about what I will be expecting of this capstone project (which type of vulnerabilities he may want me to look into/research. First meeting taking place Monday 09/06), do the research, apply and test the recent vulnerability, repeat! 
+
 Secondary/Backup Topic: **Cyber.local Logging**
 
 This service capstone could detail deploying better logging system for the cyber.local network. With cyber students sometimes causing problems to machines and in some cases the network, it would be a good idea to deploy a good logging system so that we can have a quicker response to these incidents and learn how to patch out the vulnerability they may have exploited. If this was open source only, this could be beneficial for infrastructures for companies that might not be able to afford the latest and greatest logging. (This would also be a cool Leahy Center SOC idea as maybe we could get more SOC clients that might not be able to afford their more expensive services)
 
 I am interested in this topic as I have done a bit of this type of work over the summer with the Leahy Center's SOC team but was not really able to do a lot of the dev ops side of things for it. I think it'd be good experience to try and deploy logging across the cyber.local environment for little to no cost as it can prove useful for my work after school.
+
+For this I would plan to talk to Devin as well and see what type of open source logging tools he may suggest, do some research on the best way to set these servers up on cyber.local's network, spin up some VCenter VMs and create open source logging server and deploy logging in Foster, Skiff, and Joyce cyber labs.
