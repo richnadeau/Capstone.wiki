@@ -4,7 +4,7 @@
 
 **Research Phase**- Actively Researching a CVE and its related services and configurations
 
-**CVEs** - Common Vulnerabilities and Exposures for certain services and configurations
+**CVEs** - Common Vulnerabilities and Exposures for certain services and configurations, will most likely start researching these using cvedetails.com
 
 **Services** - Different Protocols/Services such as SSH, MySQL, Samba, etc. that may have recent exploitable versions.
 
