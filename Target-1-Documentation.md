@@ -30,7 +30,8 @@ To secure our Database we ran:
 
 We chose no for all the prompts then reloaded the privileges. We then ran the command `sudo mysql -u root -p` to ensure that our db installation worked.
 
-We then created a database called “phpmyadmin” using the following command
+We then created a database called “phpmyadmin” using the following command:
+
 `Create database <databasename>`
 
 Then we went and installed php and got it setup with our webserver utilizing the following command:
@@ -47,7 +48,7 @@ Make the file look like [this.](https://github.com/richnadeau/Capstone/blob/main
 
 Then to test the installation we went to the <ip of the target server>/info.php
 
-
+![](https://github.com/richnadeau/Capstone/blob/main/CVE-2018-12613/Screenshots/info.phppage.PNG?raw=true)
 
 ## Installing the Vulnerability
 
