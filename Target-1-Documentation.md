@@ -117,6 +117,6 @@ Then use the command `exploit -j` and `sessions -i 1` to run the exploit and acc
 ![](https://github.com/richnadeau/Capstone/blob/main/CVE-2018-12613/Screenshots/exploit.PNG?raw=true)
 
 CVE Description:
-The CVE is CVE-2018-12613
+The CVE is [CVE-2018-12613](https://www.exploit-db.com/exploits/45020)
 
 -Michael Verdi
