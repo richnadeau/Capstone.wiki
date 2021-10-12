@@ -9,3 +9,4 @@
 |Rapid7. “Setting Up a Vulnerable Target | Metasploit Documentation.” Accessed September 12, 2021. https://docs.rapid7.com/metasploit/setting-up-a-vulnerable-target/.|Documentation for Metasploitable 3 which might be cool to look into using for a server or 2.|
 |Lakshmanan, Ravie. “Top 30 Critical Security Vulnerabilities Most Exploited by Hackers.” The Hacker News, July 29, 2021. https://thehackernews.com/2021/07/top-30-critical-security.html.|Good article to start at for looking at different CVEs that we can research further into.|
 |Ubuntu. “Ubuntu Server Guide,” September 1, 2021. https://ubuntu.com/server/docs.|Ubuntu Documentation will be helpful for setting up Ubuntu Target Servers|
+|https://www.exploit-db.com/exploits/44928|Where we found the CVE-2018-12613 vulnerability|
