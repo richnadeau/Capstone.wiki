@@ -114,7 +114,7 @@ Next the payload must be selected using the command:
 
 Then use the command `exploit -j` and `sessions -i 1` to run the exploit and access the shell on the target box!
 
-![](https://github.com/richnadeau/Capstone/blob/main/CVE-2018-12613/Screenshots/exploit.PNG?raw=true)
+![](https://github.com/richnadeau/Capstone/blob/main/exploit.PNG?raw=true)
 
 CVE Description:
 The CVE is [CVE-2018-12613](https://www.exploit-db.com/exploits/45020)
