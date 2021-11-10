@@ -1,0 +1,11 @@
+## Prerequisites
+
+Windows Server (Domain Controller)
+
+Windows 10 Desktop on same network as Windows Server noted above
+
+## Server Side Set Up
+
+Spin up a "sysprepped" Windows Server and configure it to be a Domain Controller (shire.local). Create account on the domain that will be used to find vulnerable passwords. A user we will create will be "gandalf" which will have the same password as another gandalf account that was breached in an earlier lab.
+
+Spin up a "sysprepped" Windows 10 Desktop and make sure it is configured on the same network as Shire.local. Rename the machine and then join it to the domain.
