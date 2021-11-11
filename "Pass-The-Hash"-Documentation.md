@@ -35,3 +35,27 @@ Open up a cmd admin window and run these commands to do so:
 `reg SAVE HKLM\SYSTEM c:\Extract\sys`
 
 ![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/ShadowADDB.png?raw=true)
+
+We will now want to extract the NT Hashes from ntds.dit fiel we just made. Run these commands in powershell admin window:
+
+`$key=Get-bootkey -SystemHivePath 'c:\extract\SYS'`
+
+`Get-ADDBAccount -All -DBPath 'C:\extract\ntds.dit' -BootKey $key`
+
+If you get a message that the database is unclean state, run this command below and then retry running command above
+
+`esentutl /p c:\extract\ntds.dit`
+
+(Screenshots)
+
+When these commands run successfully we will then move on to the domain joined windows workstation.
+
+## Windows 10 Workstation set up
+
+Now on your Windows 10 Workstation which should already domain joined, log in with your domain admin and go to local users and groups. Add non domain user to Local Admin Group
+
+Screenshot
+
+Log out and log back in as non domain user.
+
+When logged in, download and extract sysinternal pstools from https://docs.microsoft.com/en-us/sysinternals/downloads/pstools 
