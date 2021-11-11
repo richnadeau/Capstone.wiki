@@ -46,7 +46,9 @@ If you get a message that the database is unclean state, run this command below 
 
 `esentutl /p c:\extract\ntds.dit`
 
-(Screenshots)
+![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/getNTHashPt1.png?raw=true)
+
+![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/getNTHashPt2.png?raw=true)
 
 When these commands run successfully we will then move on to the domain joined windows workstation.
 
@@ -54,7 +56,7 @@ When these commands run successfully we will then move on to the domain joined w
 
 Now on your Windows 10 Workstation which should already domain joined, log in with your domain admin and go to local users and groups. Add non domain user to Local Admin Group
 
-Screenshot
+![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/addingtolocaladmin.png?raw=true)
 
 Log out and log back in as non domain user.
 
@@ -64,7 +66,9 @@ Turn off Windows Defender
 
 We will me using mimikatz in this exploit. So, download and extract mimikatz_trunk.zip from https://github.com/gentilkiwi/mimikatz/releases
 
-Run a powershell window as admin, navigate to mimikatz, launch the exe and run the following commands:
+Run a powershell window as admin, navigate to mimikatz, launch the exe (make sure it is the one in x64 if 64-bit Windows) and run the following commands:
+
+![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/mimikatz.png?raw=true)
 
 `privilege::debug`
 
@@ -78,4 +82,4 @@ It will open a cmd window with this command, you should now be able to run comma
 
 `psexec \\shire.local cmd.exe`
 
-Screenshot
+![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/exploit.png?raw=true)
