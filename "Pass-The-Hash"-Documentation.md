@@ -83,3 +83,9 @@ It will open a cmd window with this command, you should now be able to run comma
 `psexec \\shire.local cmd.exe`
 
 ![](https://github.com/richnadeau/Capstone/blob/main/PTH/Screenshots/exploit.png?raw=true)
+
+(NOTE: We may just do this on a local Windows box instead of the domain)
+
+## Storyboard
+
+I want the Windows Desktop box to be called 'Rivendell' and Gandalf to have a local non admin account on it. The goal of the exploiters, or the Orcs in this case, is to figure out that Gandalf used the same password on this Windows Desktop, use that to login and find the backups that should include the NT Hashes of the local accounts for 'Rivendell'. The Orcs can then use the power of mimikatz in order to use this tool to gain remote access 'Rivendell' as the local admin account who is none other than Elrond, the Lord of Rivendell. 
