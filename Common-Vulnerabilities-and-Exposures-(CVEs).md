@@ -7,3 +7,5 @@ These versions of MariaDB are vulnerable to remote code execution (eval injectio
 https://nvd.nist.gov/vuln/detail/CVE-2021-27928
 
 https://www.exploit-db.com/exploits/49765
+
+(W.I.P.)
