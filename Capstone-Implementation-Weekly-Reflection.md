@@ -2,4 +2,4 @@ Week 1 (1/17-1/23) - Me and the team met with Devin this week and received each 
 
 I have not encountered any issues this week as it was just a regroup and research week for me. Getting a good start on this Tuesday and Wednesday in week 2 will definitely be a good idea as I do not want to fall behind.
 
-Week 2 (1/24-1/30) - 
+Week 2 (1/24-1/30) - On Tuesday I started to sysprep my Windows Desktop needed for the vulnerability to be installed on (it can be installed on either a server or desktop but I decided to use just a desktop for now). Will begin trying to configure the box tomorrow.
