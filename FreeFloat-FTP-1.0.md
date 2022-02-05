@@ -26,7 +26,7 @@ Once we get a general idea about what byte the program crashes at, we can start 
 
 After this pattern script is ran, the FreeFloat FTP program will have crashed and the EIP would have changed. You can see the EIP using a debugger such as Immunity debugger on the host machine.
 
-![](https://github.com/richnadeau/Capstone/blob/main/FreeFloat-FTP-1.0/Screenshots/EIP-Pattern.JPG?raw=true)
+![](https://github.com/richnadeau/Capstone/blob/main/FreeFloat-FTP-1.0/Screenshots/EIP-Pattern.jpg?raw=true)
 
 Copy this EIP and insert in the following command:
 
