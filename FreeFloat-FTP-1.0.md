@@ -36,7 +36,7 @@ It will then tell you the exact match which is what byte the program crashed at 
 
 Next we will need to find our bad code, this is sometimes an extremely tedious process, but in this instance the bad characters are 00, 0A, and 0D. For more info on how to find these bad characters, check out the YouTube video linked at the bottom if interested.
 
-Four our exploit script, on our Kali VM we will want to generate our malicious shellcode to insert into the python script. You can generate many different types of commands to run using this Buffer Overflow program. 
+For our exploit script, on our Kali VM we will want to generate our malicious shellcode to insert into the python script. You can generate many different types of commands to run using this Buffer Overflow program. 
 
 This one is one that generates bad shellcode that launches calc.exe on the target's computer.
 
