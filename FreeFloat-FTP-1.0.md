@@ -50,7 +50,7 @@ We will also want to be listening for connections if we run the second shellcode
 
 `nc -nvlp 4444`
 
-Now we can edit and run the [Python script](https://github.com/richnadeau/Capstone/blob/main/FreeFloat-FTP-1.0/Python/Exploit2.py) here to try and exploit the FreeFloat FTP server. Edit the target IP (s.connect), the malicious shell code you generated should be inserted in the script as well (pwn_code),  and pay attention to the string size as well since we will need to edit that to make sure the application inserts what we need at the right place (Payload. Needs to be 'A'*251! In my example, remember that my program crashed at exactly 251 bytes).
+Now we can edit and run the [Python script](https://github.com/richnadeau/Capstone/blob/main/FreeFloat-FTP-1.0/Python/Exploit-2.py) here to try and exploit the FreeFloat FTP server. Edit the target IP (s.connect), the malicious shell code you generated should be inserted in the script as well (pwn_code),  and pay attention to the string size as well since we will need to edit that to make sure the application inserts what we need at the right place (Payload. Needs to be 'A'*251! In my example, remember that my program crashed at exactly 251 bytes).
 
 **NOTE**: The jmp_esp was found by using immunity debugger on my own instance and nop_slides is there to separate the EIP from the pwn_code used. This script should in theory work for anyone.
 
