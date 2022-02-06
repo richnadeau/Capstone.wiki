@@ -14,7 +14,7 @@ On **Friday**, I started looking into FreeFloat FTP Server 1.0 as a Buffer Overf
 
 On **Sunday**, I installed and configured FreeFloat FTP Server 1.0 onto Windows 10 LTSC the same way I did with Windows 10 Pro 21H1. This version of Windows 10 I used today had no issues with running the vulnerable software so I was able to go onward with trying to exploit it. I tried to used [this python script](https://www.exploit-db.com/raw/46763) (including running the MSFVenom command to generate shellcode and using the Metasploit module to setup/start the listener) and had no luck doing so. The result of the script for me would just close or crash the FTP server that was running on the vulnerable machine. On the bright side, that means the vulnerable server is working and I am able to remotely close/crash it using this script, but unfortunately I have yet to crack how to open up a remote session with the listener that is open.
 
-### Week 2 (1/31-2/06)
+### Week 3 (1/31-2/06)
 
 On **Tuesday**, I resumed my efforts into trying to figure out how to do Buffer Overflow via multiple different scripts listed online (exploit-db) with no luck. Played around with Immunity Debugger to see what was going on with the program but was immediately overwhelmed with the amount of values spat at me that I was uncertain about. Watched a few YouTube videos to try and help decipher how Buffer Overflow and Immunity Debugger works still being left a bit confused. Scheduled a meeting with Devin tomorrow during his office hours and a meeting with Mohammed to try and get some much needed guidance for this exploit. Luckily, the program is still crashing after each script I have been running which I think is a good sign.
 
