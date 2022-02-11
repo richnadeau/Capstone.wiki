@@ -54,6 +54,11 @@ Now we can edit and run the [Python script](https://github.com/richnadeau/Capsto
 
 **NOTE**: The JMP ESP was found by using immunity debugger on my own instance and nop_slides is there to separate the EIP from the pwn_code used. This script only works in my instance as the user will need to find the JMP ESP for their running FTPServer. Unfortunatley, the JMP ESP changes everytime the machine is rebooted, so it can be a little tricky to exploit.
 
+### Storyboard
+
+The original storyboard for this box is that the Nazgul (attackers) were trying to gain access to the inner part of the city, the white tree of Gondor. In order to gain access, the can get control of it by finding a hole (FreeFloat FTP) in the inner walls and gaining access to Denethor that way. By having access to Denethor and his account, they can burn down White Tree of Gondor and take over the rest of the city. 
+
+NOTE: This storyboard will have to change as I believe they want this on the Rivendell Domain instead of the Gondor domain. 
 
 ### Sources
 
