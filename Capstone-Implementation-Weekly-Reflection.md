@@ -25,3 +25,13 @@ On **Thursday**, the team met with Devin and was told that my project was going 
 **Friday** was a big breakthrough day for me as I finally got the exploit working. I was able to open calc.exe remotely and then eventually open a reverse shell into the target machine as well using the exploit. Tomorrow I will document the steps I took to get there. Re watching the YouTube video Devin sent me definitely helped.
 
 On **Saturday**, I updated my [documentation](https://github.com/richnadeau/Capstone/wiki/FreeFloat-FTP-1.0) and uploaded all my most current working scripts to my GitHub. Relieved to be able to finish the week strong and finally crack the Buffer Overflow exploit. Next week I will mostly be focusing on getting some rust off of my Ansible skills and automating the FreeFloat vulnerability and getting into the redeployment of other boxes from last semester as well. I will also need to do come up with a storyboard for the FreeFloat vulnerable server as well.
+
+### Week 4 (2/07-2/13)
+
+On **Tuesday**, I unfortunately realized that the exploit can be a bit trickier than anticipated as the JMP ESP part of my Exploit script changes on reboot. This means the only way a student would be able to exploit this would be if they used immunity debugger on the machine there are trying to exploit to figure out the JMP ESP on the current session. This definitely put a foil in my plans as I thought I would be able to just put the executable in the "Start Up" Directory for the local admin account and then the student could exploit it on boot up. Tried looking into ways on how to fix this issue with no luck coming up yet.
+
+On **Wednesday**, despite the unfortunate results of yesterday I began working on the storyboard of the box as well as the Ansible deployment of the box. Decided to name the box WHITETREE in reference to the white tree of Gondor. The Ansible Playbook I pushed today is working but it still needs some things added as the exploit is still unexploitable without using immunity debugger. 
+
+On **Thursday**, I met with the team and Devin. Updated Devin in person with my progress and what's been going on. He wants me to take a pause on the buffer overflow for now since it was more of a long term project anyways and to shift gears towards the redeployment of past semesters' target boxes. Also, my storyboard for buffer overflow will need to be redone at some point as it will actually be on the Rivendell range instead of the Gondor range. 
+
+On **Friday**, I uploaded my Sprint 1 report and Demo along with also updating my GitHub. 
