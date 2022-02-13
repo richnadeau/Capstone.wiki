@@ -34,4 +34,6 @@ On **Wednesday**, despite the unfortunate results of yesterday I began working o
 
 On **Thursday**, I met with the team and Devin. Updated Devin in person with my progress and what's been going on. He wants me to take a pause on the buffer overflow for now since it was more of a long term project anyways and to shift gears towards the redeployment of past semesters' target boxes. Also, my storyboard for buffer overflow will need to be redone at some point as it will actually be on the Rivendell range instead of the Gondor range. 
 
-On **Friday**, I uploaded my Sprint 1 report and Demo along with also updating my GitHub. 
+On **Friday**, I uploaded my Sprint 1 report and Demo along with also updating my GitHub.
+
+On **Saturday**, I began with working on creating a base image for Devin of Ubuntu server 22. It was a little difficult finding the correct ISO because it is still in beta, but I eventually found it. Installed the OS, created a deployer account, installed apache2, MySQL, and php packages (LAMP Stack) on the box. I messaged Devin on GitHub about it and asked if he had any questions about the box or if he wanted anything else on it before extracting it as an OVF for him to deploy in our environment. Planning to enjoy my Sunday and get back to work on this next week along with starting the redeployment of previous target servers.
