@@ -2,13 +2,13 @@
 
 Software Used:
 
-Ubuntu Base image
+Ubuntu 20.04 LTS Server
 
-Mysql version:
+Mysql version 8.0.28
 
 Apache2
 
-Php 7.4
+PHP 7.4
 
 PhpMyadmin 4.8.1
 
@@ -17,9 +17,10 @@ PhpMyadmin 4.8.1
 First setup and network an Ubuntu Server VM. This will be the target machine that will contain the vulnerability on it.
 Next utilizing sudo permissions run the following command:
 
-`Sudo apt-get install apache2`
+`sudo apt-get install apache2`
 
 Using another machine we went to the target machine's IP and then once the Apache2 screen showed up we knew that the page worked.
+
 Next we ran the command:
 
 `sudo apt-get install mysql-server`
@@ -30,9 +31,13 @@ To secure our Database we ran:
 
 We chose no for all the prompts then reloaded the privileges. We then ran the command `sudo mysql -u root -p` to ensure that our db installation worked.
 
-We then created a database called “phpmyadmin” using the following command:
+We then created a user for MySQL who can log in to phpMyAdmin using the following SQL Queries
 
-`Create database <databasename>`
+```
+CREATE USER 'gandalf'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON * . * TO 'gandalf'@'localhost';
+FLUSH PRIVILEGES;
+```
 
 Then we went and installed php and got it setup with our webserver utilizing the following command:
 
