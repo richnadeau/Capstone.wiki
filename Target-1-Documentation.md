@@ -59,11 +59,11 @@ Then to test the installation we went to the <ip of the target server>/info.php
 
 First we had to download the file with the proper version of PHPMyAdmin, which was 4.8.1. This was downloaded from the phpMyAdmin archives using the command:
  
-`wget https://files.phpmyadmin.net/phpMyAdmin/4.8.1/phpMyAdmin-4.8.1-english.tar.xz`
+`wget https://files.phpmyadmin.net/phpMyAdmin/4.8.1/phpMyAdmin-4.8.1-english.tar.gz`
 
 Next we untar the program and move the files to the ‘/usr/share/phpmyadmin’ directory.
 
-`tar -cvf phpMyAdmin-4.8.1-english.tar.xz`
+`tar -xf phpMyAdmin-4.8.1-english.tar.gz`
 
 `mv phpMyAdmin-4.8.1-english /usr/share/phpmyadmin`
 
