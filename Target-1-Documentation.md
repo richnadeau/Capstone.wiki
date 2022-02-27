@@ -91,6 +91,12 @@ Then you have to run the commands:
 
 Should look like [this.](https://github.com/richnadeau/Capstone/blob/main/CVE-2018-12613/phpini/php.ini) after you are done editing.
 
+Lastly, enable the PhpMyAdmin config using this following command.
+
+`sudo a2enconf phpmyadmin`
+
+`sudo systemctl restart apache2`
+
 Then the target should be accessible at <ip>/phpmyadmin!
 
 ![](https://github.com/richnadeau/Capstone/blob/main/CVE-2018-12613/Screenshots/phpmyadminwebpage.PNG?raw=true)
