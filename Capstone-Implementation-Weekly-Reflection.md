@@ -56,7 +56,7 @@ On **Thursday**, I met with the the team and updated Devin with my progress. He 
 
 On **Thursday Night/Friday Morning** I was able to get the Ubuntu 20 base image complete and sent out to Devin for him to deploy in the environment. The two big things I added was PyMySQL (so that we can run SQL Queries remotely if needed for a vulnerability) and a deployer mysql user. I also made sure all shell and mysql history was cleared before sending it over to Devin. Hopefully the OVF deploys fine in the environment. I was also able to change nan-curunir's Ansible playbook and inventory so that passwords are changed, flags are changed, and SQL Queries are ran. Running SQL queries via Ansible took me a little bit to understand and get working, but once I did get the syntax right it worked great and I will definitely be using it in the future! Checked/edited the documentation for nan-curunir as well to make sure it was accurate still. Updated Devin with the changes I made to the playbook/inventory and sent him over the base Ubuntu 20 Server OVF file.
 
-### Week 8 (2/28-3/6)
+### Week 7 (2/28-3/6)
 
 On **Wednesday**, I met with Mohammed via Google Meets so that he could show me his vulnerability. It looked great so I told him to send me set up documentation so that I can write an Ansible playbook for its deployment. While he did that, I worked on testing my newly deployed base Ubuntu image on VCenter. It worked great as nan curunir was able to be deployed onto there with no problems. However, Mike ended up reaching out to me saying he needed more php packages installed on the base Ubuntu image. We will discuss this with Devin tomorrow. Mohammed got back to me with the documentation too, I will start on working on the Ansible playbook for this ASAP.
 
