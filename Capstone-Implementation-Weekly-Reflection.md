@@ -66,7 +66,7 @@ On **Thursday**, I met with Devin and the team and we discussed our progress. I 
 
 On **Friday**, I updated the base Ubuntu image and pinged Devin about it. He should be pulling off of the base snapshot I have of the Ubuntu instance in my student folder to create the new base Ubuntu image for us to deploy on soon. I updated Mike on the status of it as well. I did my video for Sprint 2 demo that was due on Sunday as well since I will not get much if any time to work on Capstone this weekend due to a family event that I am travelling home for.
 
-### Week 7 (3/7-3/13)
+### Week 8 (3/7-3/13)
 
 On **Wednesday**, I got on a call with Mohammed to see what was wrong with my Ansible playbook so that we could finish the deployment of Misty Mountains for Devin on time. After some troubleshooting, we figured out that I forgot to run the bash script that sets up vsftpd and that the password be tried to set the gitea password to was invalid. After making these changes, we successfully deployed the box with the vulnerable Gitea version and vsftpd on VCenter which was a huge success. After doing that and updating Devin's Github, I went to help Mike with his Ansible for Bree. Showed him proper Ansible playbook/inventory syntaxes and what packages he needed installed to run them. We plugged away at the playbook, but decided to take a break. He said he should be good to work on and finish it on his own time now.
 
