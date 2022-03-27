@@ -71,3 +71,19 @@ On **Friday**, I updated the base Ubuntu image and pinged Devin about it. He sho
 On **Wednesday**, I got on a call with Mohammed to see what was wrong with my Ansible playbook so that we could finish the deployment of Misty Mountains for Devin on time. After some troubleshooting, we figured out that I forgot to run the bash script that sets up vsftpd and that the password be tried to set the gitea password to was invalid. After making these changes, we successfully deployed the box with the vulnerable Gitea version and vsftpd on VCenter which was a huge success. After doing that and updating Devin's Github, I went to help Mike with his Ansible for Bree. Showed him proper Ansible playbook/inventory syntaxes and what packages he needed installed to run them. We plugged away at the playbook, but decided to take a break. He said he should be good to work on and finish it on his own time now.
 
 On **Thursday**, I focused on cleaning up my Github project board and updating issues that were open. I decided to close redeployment issues that were all set and just ready to be redeployed as they might be there for a while and I can always just reopen the issue if Devin needs changes. Before the end of spring break, I will need to have Prancing Pony redeployed and documentation updated on Devin's Github for both Prancing Pony and Misty Mountain. Will not be able to work on these until Monday or Tuesday, as I will be in Montreal until then.
+
+### Spring Break Week (3/14-3/20)
+
+On **Thursday** over Spring Break, I worked on the redeployment of Prancing Pony today. Did not run into many issues and sent Devin an update when I finished it. He got back to me quickly saying that he wanted a different username and password to be used for this vulnerable box. I sent Mike a message to see if he had a password that students would breach after they exploit his box and am awaiting a response. I will still need to test the playbook on the VCenter environment too to make sure it runs properly.
+
+### Week 9 (3/21-3/27)
+
+On **Tuesday**, I met with Joe and the team to update our progress on the current Sprint. I got a message from Devin saying that he needs a base Windows 10 image for the VCenter environment. I ended up altering the one he already had by removing the "champuser" user, adding a local admin "deployer" user, updating the box, and finally installing OpenSSH server onto the box. I got in touch with Mike and he said he does not have a password for me to use for PrancingPony. I ended up using a different one instead used for the "gloin" box that students should have breached in a previous lab. I changed my playbook around to reflect this change and updated Devin on it. I've also tested my playbook on my Base Windows 10 image I made and it deployed with no issues. It should now be good for deployment.
+
+On **Wednesday**, I officially deployed PrancingPony to VCenter and it is now ready for exploit. Made an "exploit ready" snapshot for Devin as well and updated him on this progress. Will touch base with the team and Devin tomorrow during our meeting.
+
+On **Thursday**, the team met with Devin. He wants me to look into a SQLinjection. He also wants me to tests Mike's exploit out. Also, he wants me to change Misty Mountains playbook as one of the files will now be pulled from our "rocky" file server since it is over 100 MB in size. I will start work on this over the weekend and get the ball rolling.
+
+On **Friday**, unfortunately cyber.local was down so I didn't get to do much besides communicate with Mike when he was going to be able to deploy his Bree box that I need to test onto VCenter (wehn it comes back up).
+
+On **Sunday**, cyber.local crashed again as I was working on it freezing my VMs. Didn't get to do much today because of that. Hoping that when Tuesday comes around cyber.local will be more stable again.
