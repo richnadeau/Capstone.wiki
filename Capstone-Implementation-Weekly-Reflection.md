@@ -84,6 +84,16 @@ On **Wednesday**, I officially deployed PrancingPony to VCenter and it is now re
 
 On **Thursday**, the team met with Devin. He wants me to look into a SQLinjection. He also wants me to tests Mike's exploit out. Also, he wants me to change Misty Mountains playbook as one of the files will now be pulled from our "rocky" file server since it is over 100 MB in size. I will start work on this over the weekend and get the ball rolling.
 
-On **Friday**, unfortunately cyber.local was down so I didn't get to do much besides communicate with Mike when he was going to be able to deploy his Bree box that I need to test onto VCenter (wehn it comes back up).
+On **Friday**, unfortunately cyber.local was down so I didn't get to do much besides communicate with Mike when he was going to be able to deploy his Bree box that I need to test onto VCenter (when it comes back up).
 
 On **Sunday**, cyber.local crashed again as I was working on it freezing my VMs. Didn't get to do much today because of that. Hoping that when Tuesday comes around cyber.local will be more stable again.
+
+### Week 10 (3/28-4/3)
+
+On **Monday**, I was able to start researching into different SQL injections. A vulnerable version of MySQL Squid Access Report caught my eye and it is a SQL injecting/cross-site script so I think that would be fun to work on. I forwarded the links to the CVE to Devin to get confirmation this is something I should work on.
+
+On **Tuesday**, I finally was able to work with Mike on testing PrancingPony and Bree for the range. He deployed Bree onto a box and I was able to successfully test that it works as intended and is ready for range deployment. He then tested my PrancingPony box to confirm that it was working as intended as well and is good to be deployed on the range too. After this, I started working on setting up a CentOS7 box to work on for the SQL injection next time I get to work on capstone in the lab. I also made a few changes to polish the MistyMountains playbook today as well so that it pulls the Gitea file from the "Rocky" file server Devin set up instead of pushing it from the local machine.
+
+On **Thursday**, we met with the team to get a few updates. I got the go ahead to work on the SQLInjection on CentOS7. I will also need to create a Windows 8 base image for Dan's vulnerable box and automate his vulnerability. I talked to Devin to ask when the best time would be to deploy MistyMountains for him to test it and we could do that after the meeting. After the meeting, I deployed MistyMountains on a base Ubuntu image on VCenter and got the ok from Devin that it is good to go for the range.
+
+On **Saturday**, I decided to be proactive and create a Windows 8.1 base image for the range to use. I finished this, exported as an ovf, uploaded the files to our shared Google Drive OVA folder, and pinged Devin about it so he was made aware of it. This needed to be done for Dan's vulnerability that I will need to automate soon. I messaged Dan on Mattermost and am awaiting for a response so that I can start working on the playbook for it when I get a chance.
