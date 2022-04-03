@@ -10,3 +10,8 @@
 |Lakshmanan, Ravie. “Top 30 Critical Security Vulnerabilities Most Exploited by Hackers.” The Hacker News, July 29, 2021. https://thehackernews.com/2021/07/top-30-critical-security.html.|Good article to start at for looking at different CVEs that we can research further into.|
 |Ubuntu. “Ubuntu Server Guide,” September 1, 2021. https://ubuntu.com/server/docs.|Ubuntu Documentation will be helpful for setting up Ubuntu Target Servers|
 |https://www.exploit-db.com/exploits/44928|Where we found the CVE-2018-12613 vulnerability|
+|https://www.exploit-db.com/exploits/50038|Wise Care Unquoted Service Path Vulnerability|
+|https://www.exploit-db.com/exploits/50185|Cockpit CMS Vulnerability (Username Enumeration & Password Reset via NoSQL Injection) CVE-2020-35847 + CVE-2020-35848|
+|https://www.exploit-db.com/exploits/46763|FreeFloat FTP Server 1.0 - Remote Buffer Overflow|
+|https://youtu.be/D4kETAG2kaU|Youtube Guide on How to Buffer Overflow w/ FreeFloat FTP Server|
+|https://www.exploit-db.com/exploits/44483|MySQL Squid Access Report - SQL Injection / Cross-Site Scripting|
