@@ -98,7 +98,7 @@ On **Thursday**, we met with the team to get a few updates. I got the go ahead t
 
 On **Saturday**, I decided to be proactive and create a Windows 8.1 base image for the range to use. I finished this, exported as an ovf, uploaded the files to our shared Google Drive OVA folder, and pinged Devin about it so he was made aware of it. This needed to be done for Dan's vulnerability that I will need to automate soon. I messaged Dan on Mattermost and am awaiting for a response so that I can start working on the playbook for it when I get a chance.
 
-### Week 10 (4/4-4/10)
+### Week 11 (4/4-4/10)
 
 On **Monday**, I caught up with Dan and he told me he was still plugging away at his Windows 8 exploit and documentation for it, he said he'll keep me updated so I will wait on that for now and work on other things. Started working on the SQL injection box with CentOS7 box with no luck on the Squid Access Report today. I got close (I think) to getting it working, but am having problems with the service trying to connect with the local SQL database. Tried multiple different troubleshooting methods including creating new accounts, trying different password, allowing more services through firewall-cmd, with no luck. I will come back to this tomorrow and see if I can get this web app up and running.
 
