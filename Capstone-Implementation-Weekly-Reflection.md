@@ -118,3 +118,8 @@ On **Tuesday**,  I worked on trying to get a vulnerable version of TeemIP (the v
 
 On **Thursday**, I met with Devin and the team and updated him on my progress with TeemIP vulnerability. He agreed I should try putting this on a Rocky distro of Linux. I will try and do this sometime this weekend if time allows for it since I will be home. I also sent over Devin a Windows 8 32-bit ISO to see if we can set that up in VCenter properly as the OVA/OVF files are not importing correctly.
 
+On **Sunday**, I installed Rock 8.4 onto a VM and made a base image out of it. I have never used Rocky before but it seems to be eerily similar to CentOS. Using my CentOS knowledge, I was able to catch onto Rocky in no time. I tried setting up TeemIP again with no luck tonight as I kept getting thrown 500 errors and I could not find logs for them. SELinux was set to permissive which was an issue with CentOS7 and all the packages I installed for the other version were installed here. I will look into this tomorrow.
+
+### Week 13 (4/18-4/24)
+
+On **Monday**, I was able to get TeemIP installed as I was missing the php-zip and php-json packages for it to work last night. I will need to document the set up, but first I need to find time to try and exploit this vulnerability to ensure that it works.
