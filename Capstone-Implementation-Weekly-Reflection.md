@@ -111,3 +111,10 @@ On **Thursday**, we had our meeting with Devin. He let me know that my Windows 8
 On **Friday**, I looked at my Mistymountains and Nancurunir playbooks. I forgot to add a couple plays to make a binary accessible to anyone on the box for Mistymountains so that they could escalate, so I added that play in. For Nancurunir, I forgot to make a directory writable, I added in a play to make sure it was writable. I redeployed both of these boxes and pinged Devin so that he can test them when he gets a chance. He then got back to me saying I will need to update some OS account passwords so that they can be crackable if students wanted to try and do that.
 
 On **Saturday**, I used rsmangler to create OS account user passwords so that students can then be able to crack the passwords. Updated all playbooks and passwords on our shared spreadsheet and cyber Github.
+
+### Week 12 (4/11-4/17)
+
+On **Tuesday**,  I worked on trying to get a vulnerable version of TeemIP (the vulnerability Devin suggested to me) working on CentOS7. I found a useful install guide on how to do it, but it is a little out dated as I was met with errors described in the issue on my project board. Plugged away at a bunch of these issues and eventually got stuck on the final installation part. I think it may be easier to install this on a later OS, so next time I will try to install this on CentOS8 or Rocky 8 so I can have updated versions of mysql, httpd, php, etc.
+
+On **Thursday**, I met with Devin and the team and updated him on my progress with TeemIP vulnerability. He agreed I should try putting this on a Rocky distro of Linux. I will try and do this sometime this weekend if time allows for it since I will be home. I also sent over Devin a Windows 8 32-bit ISO to see if we can set that up in VCenter properly as the OVA/OVF files are not importing correctly.
+
