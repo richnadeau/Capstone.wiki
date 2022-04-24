@@ -102,7 +102,9 @@ Select "Installing a production instance"
 
 ![image](https://user-images.githubusercontent.com/54722625/164995778-5f380d6d-ffce-47a2-b616-60c9e2f33e37.png)
 
-Defaults for the rest of the screens, then select Install!
+Defaults for the rest of the screens, then select Install! After it installs, the service is now installed and the server is now vulnerable to CVE-2019-10863.
+
+![image](https://user-images.githubusercontent.com/54722625/164996254-f7410982-ba84-4700-a5eb-069fd43767f0.png)
 
 ### Exploitation
 
