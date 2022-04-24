@@ -14,7 +14,7 @@ TeemIP 2.3.1.-1811
 
 ### Configuration
 
-First, go to `/etc/sysconfig/network-scripts/ifcfg-ensX' where X is your network adapter. You will want to change `ONBOOT` was you to "yes". This will allow the box to obtain an ip address when booted up.
+First, go to `/etc/sysconfig/network-scripts/ifcfg-ensX` where X is your network adapter. You will want to change `ONBOOT` was you to "yes". This will allow the box to obtain an ip address when booted up.
 
 Next let's perform updates and get our required packages.
 
@@ -44,3 +44,36 @@ GRANT ALL ON teemipdb.* TO ‘teemipuser’@’localhost’;
 Flush privileges;
 Exit
 ```
+
+Next we will need to edit `/etc/my.cnf.d/mysql-server.cnf` to look like this.
+
+Restart httpd and mysqld
+
+```
+sudo service httpd restart
+sudo service mysqld restart
+```
+
+Now download the vulnerable version of TeemIP, make a directory for it in html directory, and unzip it there (make sure apache owns folder as well).
+
+
+
+```
+wget https://www.exploit-db.com/apps/5006faafdc6b3662e5822d33a052cfbb-TeemIp-2.3.1-1811.zip
+sudo mkdir /var/www/html/teemip
+sudo unzip 5006faafdc6b3662e5822d33a052cfbb-TeemIp-2.3.1-1811.zip -d /var/www/html/teemip/
+chown -R apache:apache /var/www/html/teemip/
+```
+
+Add firewall rules for http via firewall-cmd
+
+```
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --reload
+```
+
+Set selinux to permissive by editing `/etc/selinux/config` to look like this.
+
+Reboot the machine using `sudo reboot`.
+
+After the reboot, navigate to the server's IP address and do the graphical installation.
