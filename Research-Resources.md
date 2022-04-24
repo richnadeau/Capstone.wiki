@@ -15,3 +15,4 @@
 |https://www.exploit-db.com/exploits/46763|FreeFloat FTP Server 1.0 - Remote Buffer Overflow|
 |https://youtu.be/D4kETAG2kaU|Youtube Guide on How to Buffer Overflow w/ FreeFloat FTP Server|
 |https://www.exploit-db.com/exploits/44483|MySQL Squid Access Report - SQL Injection / Cross-Site Scripting|
+|https://www.exploit-db.com/exploits/46641|TeemIp IPAM < 2.4.0 - 'new_config' Command Injection (Metasploit)|
