@@ -92,7 +92,7 @@ Accept License Agreement
 
 Put in mysql information
 
-![image](https://user-images.githubusercontent.com/54722625/164995759-4c44afbe-c597-4966-8860-c7a2d943f0ad.png)
+![image](https://user-images.githubusercontent.com/54722625/164996215-eb4a0b17-0c59-4a54-9abd-ab45dc9547f5.png)
 
 Create TeemIP Admin account
 
