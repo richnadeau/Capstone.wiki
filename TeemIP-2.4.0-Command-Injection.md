@@ -1,4 +1,4 @@
-# 2019-10863
+# CVE-2019-10863
 
 Software Used:
 
@@ -14,7 +14,7 @@ TeemIP 2.3.1.-1811
 
 ### Configuration
 
-First, go to `/etc/sysconfig/network-scripts/ifcfg-ensX` where X is your network adapter. You will want to change `ONBOOT` was you to "yes". This will allow the box to obtain an ip address when booted up.
+First, go to `/etc/sysconfig/network-scripts/ifcfg-ensX` where X is your network adapter. You will want to change `ONBOOT` was you to "yes". This will allow the box to obtain an ip address when booted up. The file should look something like [this](https://github.com/richnadeau/Capstone/blob/main/CVE-2019-10863/Ansible/files/ifcfg-ens160) when finished.
 
 Next let's perform updates and get our required packages.
 
@@ -45,7 +45,7 @@ Flush privileges;
 Exit
 ```
 
-Next we will need to edit `/etc/my.cnf.d/mysql-server.cnf` to look like this.
+Next we will need to edit `/etc/my.cnf.d/mysql-server.cnf` to look like [this](https://github.com/richnadeau/Capstone/blob/main/CVE-2019-10863/Ansible/files/mysql-server.cnf).
 
 Restart httpd and mysqld
 
@@ -72,8 +72,9 @@ sudo firewall-cmd --permanent --add-service=http
 sudo firewall-cmd --reload
 ```
 
-Set selinux to permissive by editing `/etc/selinux/config` to look like this.
+Set selinux to permissive by editing `/etc/selinux/config` to look like [this](https://github.com/richnadeau/Capstone/blob/main/CVE-2019-10863/Ansible/files/config).
 
 Reboot the machine using `sudo reboot`.
 
 After the reboot, navigate to the server's IP address and do the graphical installation.
+
