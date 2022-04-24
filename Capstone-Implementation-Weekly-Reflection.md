@@ -123,3 +123,13 @@ On **Sunday**, I installed Rock 8.4 onto a VM and made a base image out of it. I
 ### Week 13 (4/18-4/24)
 
 On **Monday**, I was able to get TeemIP installed as I was missing the php-zip and php-json packages for it to work last night. I will need to document the set up, but first I need to find time to try and exploit this vulnerability to ensure that it works.
+
+On **Wednesday** I attempted to try and exploit TeemIP. I imported the Metasploit module given on exploit-db for this vulnerability, but it kept returning that this version of TeemIP is not vulnerable and quitting the exploit. Tried installing a different vulnerable version of TeemIP with the same results. Will have to update Devin on this tomorrow to let him know my progress.
+
+On **Thursday**, we had our meeting with Devin in the morning and I updated him with my progress on the TeemIP command injection vulnerability. He suggests taking out the version checker in the Metasploit module and trying to rerun it. I will try that next time I work on it. He also wants me to redeploy "prancingpony", which I will do as soon as possible.
+
+Later on, I double-checked and then deployed "prancingpony" onto the range and pointed Devin in the direction of it. That should be good to go now.
+
+On **Saturday**, I finally got the exploit working for TeemIP. Removing the version checker part of the Metasploit module seemed to have done the trick. Turns out that the checker did not account for minor versions of TeemIP, causing the checker to not work. I pinged Devin to let him know this is now working and will do documentation for this tomorrow.
+
+On **Sunday**, I finished documentation for setting up a vulnerable version of TeemIP on a Rocky server. The sprint 4 demo video has also been submitted showing a successful exploit of TeemIP, documentation, and what I have left. This next week, I will need to try and get ansible working for this along with a story board and a way for students to escalate privileges with this exploit. 
