@@ -39,7 +39,7 @@ Log into mysql as root via `mysql -u root -p` and do the following queries.
 
 ```
 CREATE DATABASE teemipdb;
-CREATE USER 'teemipuser'@'localhost' IDENTIFIED BY 'password';
+CREATE USER 'teemipuser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
 GRANT ALL ON teemipdb.* TO 'teemipuser'@'localhost';
 Flush privileges;
 Exit
@@ -77,6 +77,32 @@ Set selinux to permissive by editing `/etc/selinux/config` to look like [this](h
 Reboot the machine using `sudo reboot`.
 
 After the reboot, navigate to the server's IP address and do the graphical installation.
+
+Navigate to `http://<your-ip>/teemip/web/` with you preferred browser and you will be greeted with the set up page. Click continue ignoring prerequisite warning.
+
+![image](https://user-images.githubusercontent.com/54722625/164995306-c65afab0-d8cd-4781-9b7e-5b4b4a83f2e1.png)
+
+Select "Install a new TeemIP".
+
+![image](https://user-images.githubusercontent.com/54722625/164995570-9d3d02ea-d63a-42aa-aff9-0cd07a01be0b.png)
+
+Accept License Agreement
+
+![image](https://user-images.githubusercontent.com/54722625/164995586-2c9f1a6f-64f4-4953-bf7a-6819d9a7b8c1.png)
+
+Put in mysql information
+
+![image](https://user-images.githubusercontent.com/54722625/164995759-4c44afbe-c597-4966-8860-c7a2d943f0ad.png)
+
+Create TeemIP Admin account
+
+![image](https://user-images.githubusercontent.com/54722625/164995747-0b2eee8f-199a-4f93-8d7e-ed86c10a737f.png)
+
+Select "Installing a production instance"
+
+![image](https://user-images.githubusercontent.com/54722625/164995778-5f380d6d-ffce-47a2-b616-60c9e2f33e37.png)
+
+Defaults for the rest of the screens, then select Install!
 
 ### Exploitation
 
