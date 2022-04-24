@@ -39,8 +39,9 @@ Log into mysql as root via `mysql -u root -p` and do the following queries.
 
 ```
 CREATE DATABASE teemipdb;
-CREATE USER 'teemipuser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+CREATE USER 'teemipuser'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL ON teemipdb.* TO 'teemipuser'@'localhost';
+ALTER USER 'teemipuser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
 Flush privileges;
 Exit
 ```
