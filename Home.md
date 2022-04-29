@@ -2,7 +2,9 @@
 
 ## Project Summary
 
-My capstone team and I worked with our Professors, Devin Paden and Joe Eastman, to better the Ethical Hacking course we offer to Cybersecurity students here at Champlain College. We found more recent vulnerabilities that teach the same basic concepts, automated their configurations via Ansible, and pushed them out to our secure VCenter environment.
+My capstone team and I worked with our Professors, Devin Paden and Joe Eastman, to better the Ethical Hacking course we offer to Cybersecurity students here at Champlain College. We found more recent vulnerabilities that teach the same basic concepts, automated their configurations via Ansible, and pushed them out to our secure VSphere environment.
+
+## Table of Contents
 
 ### [Abstract, Problem(s), Purpose](https://github.com/richnadeau/Capstone/wiki/Abstract,-Problem,-and-Purpose)
 
@@ -13,6 +15,12 @@ My capstone team and I worked with our Professors, Devin Paden and Joe Eastman, 
 ### [Concerns and Implications](https://github.com/richnadeau/Capstone/wiki/Concerns-&-Implications)
 
 ### [MindMap](https://github.com/richnadeau/Capstone/wiki/Target-Server-Dev-Ops-Mindmap-with--Outline)
+
+### [Dependencies](https://github.com/richnadeau/Capstone/wiki/Dependencies)
+
+### [Weekly Reflections](https://github.com/richnadeau/Capstone/wiki/Capstone-Implementation-Weekly-Reflection)
+
+### [Resources](https://github.com/richnadeau/Capstone/wiki/Research-Resources)
 
 ## Target Servers Worked On
 
